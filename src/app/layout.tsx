@@ -74,7 +74,7 @@ const jsonLd = {
   url: "https://living.serayastays.com",
   logo: "https://living.serayastays.com/icon.png",
   image: "https://living.serayastays.com/og-image.jpg",
-  telephone: "+971532841002",
+  telephone: "+13322841002",
   email: "hello@serayastays.com",
   address: {
     "@type": "PostalAddress",

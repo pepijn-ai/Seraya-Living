@@ -70,7 +70,7 @@ Living uses the main Seraya design system — canonical reference: `~/.claude/re
 ## Gotchas
 - **No tests, no CI** — verify by loading the page.
 - `RESEND_API_KEY` unset → `/api/inquiry` logs to console instead of sending. Production must have it in Vercel env.
-- **Phone mismatch:** JSON-LD `telephone` is `+971532841002` (UAE); WhatsApp uses `13322841002` (US prefix). Confirm intent before reconciling.
+- **Phone:** +1 332 284 1002 is the one general number (calls and WhatsApp). The old UAE number +971 53 284 1002 is dead; never use it.
 - **Untracked working-tree state:** `brochure-clean/`, `brochure-print.mjs`, and an `Images ` folder (trailing space) are not in git; commit or clean deliberately.
 - `tailwind.config.ts` exists but tokens live in `globals.css` `@theme` — don't add tokens to the config file.
 
